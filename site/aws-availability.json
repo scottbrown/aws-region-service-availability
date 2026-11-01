@@ -2,10 +2,10 @@
   "metadata": {
     "docsPage": "https://docs.aws.amazon.com/general/latest/gr/aws-service-information.html",
     "source": "Per-service endpoint pages (docs.aws.amazon.com/general/latest/gr/<service>.html), normalized per endpoint type",
-    "serviceCount": 270,
+    "serviceCount": 269,
     "regionCount": 36,
-    "multiEndpointTypeServices": 58,
-    "partialAvailabilityCells": 482,
+    "multiEndpointTypeServices": 59,
+    "partialAvailabilityCells": 497,
     "note": "A region is \"full\" if every endpoint type is offered there, \"partial\" if only some (e.g. SES API present but Inbound/SMTP absent in ca-west-1)."
   },
   "regions": [
@@ -14,7 +14,7 @@
       "name": "Canada (Central)",
       "continent": "North America",
       "partition": "aws",
-      "serviceCount": 206
+      "serviceCount": 207
     },
     {
       "code": "ca-west-1",
@@ -28,21 +28,21 @@
       "name": "Mexico (Central)",
       "continent": "North America",
       "partition": "aws",
-      "serviceCount": 115
+      "serviceCount": 116
     },
     {
       "code": "us-east-1",
       "name": "US East (N. Virginia)",
       "continent": "North America",
       "partition": "aws",
-      "serviceCount": 253
+      "serviceCount": 252
     },
     {
       "code": "us-east-2",
       "name": "US East (Ohio)",
       "continent": "North America",
       "partition": "aws",
-      "serviceCount": 221
+      "serviceCount": 222
     },
     {
       "code": "us-gov-east-1",
@@ -56,7 +56,7 @@
       "name": "AWS GovCloud (US-West)",
       "continent": "North America",
       "partition": "aws-us-gov",
-      "serviceCount": 167
+      "serviceCount": 168
     },
     {
       "code": "us-west-1",
@@ -70,7 +70,7 @@
       "name": "US West (Oregon)",
       "continent": "North America",
       "partition": "aws",
-      "serviceCount": 246
+      "serviceCount": 248
     },
     {
       "code": "sa-east-1",
@@ -84,21 +84,21 @@
       "name": "Europe (Frankfurt)",
       "continent": "Europe",
       "partition": "aws",
-      "serviceCount": 230
+      "serviceCount": 231
     },
     {
       "code": "eu-central-2",
       "name": "Europe (Zurich)",
       "continent": "Europe",
       "partition": "aws",
-      "serviceCount": 141
+      "serviceCount": 142
     },
     {
       "code": "eu-north-1",
       "name": "Europe (Stockholm)",
       "continent": "Europe",
       "partition": "aws",
-      "serviceCount": 190
+      "serviceCount": 191
     },
     {
       "code": "eu-south-1",
@@ -112,21 +112,21 @@
       "name": "Europe (Spain)",
       "continent": "Europe",
       "partition": "aws",
-      "serviceCount": 155
+      "serviceCount": 156
     },
     {
       "code": "eu-west-1",
       "name": "Europe (Ireland)",
       "continent": "Europe",
       "partition": "aws",
-      "serviceCount": 243
+      "serviceCount": 245
     },
     {
       "code": "eu-west-2",
       "name": "Europe (London)",
       "continent": "Europe",
       "partition": "aws",
-      "serviceCount": 222
+      "serviceCount": 223
     },
     {
       "code": "eu-west-3",
@@ -154,7 +154,7 @@
       "name": "Middle East (Bahrain)",
       "continent": "Middle East",
       "partition": "aws",
-      "serviceCount": 152
+      "serviceCount": 150
     },
     {
       "code": "af-south-1",
@@ -168,7 +168,7 @@
       "name": "Asia Pacific (Hong Kong)",
       "continent": "Asia Pacific",
       "partition": "aws",
-      "serviceCount": 162
+      "serviceCount": 163
     },
     {
       "code": "ap-east-2",
@@ -182,7 +182,7 @@
       "name": "Asia Pacific (Tokyo)",
       "continent": "Asia Pacific",
       "partition": "aws",
-      "serviceCount": 228
+      "serviceCount": 231
     },
     {
       "code": "ap-northeast-2",
@@ -203,28 +203,28 @@
       "name": "Asia Pacific (Mumbai)",
       "continent": "Asia Pacific",
       "partition": "aws",
-      "serviceCount": 209
+      "serviceCount": 210
     },
     {
       "code": "ap-south-2",
       "name": "Asia Pacific (Hyderabad)",
       "continent": "Asia Pacific",
       "partition": "aws",
-      "serviceCount": 140
+      "serviceCount": 141
     },
     {
       "code": "ap-southeast-1",
       "name": "Asia Pacific (Singapore)",
       "continent": "Asia Pacific",
       "partition": "aws",
-      "serviceCount": 224
+      "serviceCount": 226
     },
     {
       "code": "ap-southeast-2",
       "name": "Asia Pacific (Sydney)",
       "continent": "Asia Pacific",
       "partition": "aws",
-      "serviceCount": 235
+      "serviceCount": 237
     },
     {
       "code": "ap-southeast-3",
@@ -245,21 +245,21 @@
       "name": "Asia Pacific (Malaysia)",
       "continent": "Asia Pacific",
       "partition": "aws",
-      "serviceCount": 144
+      "serviceCount": 146
     },
     {
       "code": "ap-southeast-6",
       "name": "Asia Pacific (New Zealand)",
       "continent": "Asia Pacific",
       "partition": "aws",
-      "serviceCount": 109
+      "serviceCount": 110
     },
     {
       "code": "ap-southeast-7",
       "name": "Asia Pacific (Thailand)",
       "continent": "Asia Pacific",
       "partition": "aws",
-      "serviceCount": 124
+      "serviceCount": 125
     }
   ],
   "services": [
@@ -715,7 +715,6 @@
             "eu-west-3",
             "il-central-1",
             "me-central-1",
-            "me-south-1",
             "mx-central-1",
             "sa-east-1",
             "us-east-1",
@@ -725,7 +724,7 @@
             "us-west-1",
             "us-west-2"
           ],
-          "regionCount": 36,
+          "regionCount": 35,
           "excludedByNote": []
         },
         {
@@ -801,7 +800,7 @@
         "eu-west-3": "full",
         "il-central-1": "full",
         "me-central-1": "full",
-        "me-south-1": "full",
+        "me-south-1": "partial",
         "mx-central-1": "full",
         "sa-east-1": "full",
         "us-east-1": "full",
@@ -1507,6 +1506,7 @@
           "regions": [
             "ap-northeast-1",
             "ap-south-1",
+            "ap-southeast-1",
             "ap-southeast-2",
             "ca-central-1",
             "eu-central-1",
@@ -1518,7 +1518,7 @@
             "us-gov-west-1",
             "us-west-2"
           ],
-          "regionCount": 12,
+          "regionCount": 13,
           "excludedByNote": []
         }
       ],
@@ -1530,7 +1530,7 @@
         "ap-northeast-3": "partial",
         "ap-south-1": "full",
         "ap-south-2": "partial",
-        "ap-southeast-1": "partial",
+        "ap-southeast-1": "full",
         "ap-southeast-2": "full",
         "ap-southeast-3": "partial",
         "ap-southeast-4": "partial",
@@ -2732,6 +2732,16 @@
         "us-west-1": "full",
         "us-west-2": "full"
       }
+    },
+    {
+      "slug": "cwomni.html",
+      "name": "Amazon CloudWatch Omni",
+      "scope": "unknown",
+      "regions": [],
+      "regionCount": 0,
+      "endpointTypeCount": 0,
+      "endpointTypes": [],
+      "regionStatus": {}
     },
     {
       "slug": "cw_rum_region.html",
@@ -4388,10 +4398,12 @@
             "sa-east-1",
             "us-east-1",
             "us-east-2",
+            "us-gov-east-1",
+            "us-gov-west-1",
             "us-west-1",
             "us-west-2"
           ],
-          "regionCount": 32,
+          "regionCount": 34,
           "excludedByNote": []
         },
         {
@@ -4472,8 +4484,8 @@
         "sa-east-1": "full",
         "us-east-1": "full",
         "us-east-2": "full",
-        "us-gov-east-1": "partial",
-        "us-gov-west-1": "partial",
+        "us-gov-east-1": "full",
+        "us-gov-west-1": "full",
         "us-west-1": "full",
         "us-west-2": "full"
       }
@@ -8585,13 +8597,14 @@
         "il-central-1",
         "me-central-1",
         "me-south-1",
+        "mx-central-1",
         "sa-east-1",
         "us-east-1",
         "us-east-2",
         "us-west-1",
         "us-west-2"
       ],
-      "regionCount": 31,
+      "regionCount": 32,
       "endpointTypeCount": 1,
       "endpointTypes": [
         {
@@ -8624,13 +8637,14 @@
             "il-central-1",
             "me-central-1",
             "me-south-1",
+            "mx-central-1",
             "sa-east-1",
             "us-east-1",
             "us-east-2",
             "us-west-1",
             "us-west-2"
           ],
-          "regionCount": 31,
+          "regionCount": 32,
           "excludedByNote": []
         }
       ],
@@ -8661,35 +8675,12 @@
         "il-central-1": "full",
         "me-central-1": "full",
         "me-south-1": "full",
+        "mx-central-1": "full",
         "sa-east-1": "full",
         "us-east-1": "full",
         "us-east-2": "full",
         "us-west-1": "full",
         "us-west-2": "full"
-      }
-    },
-    {
-      "slug": "amt.html",
-      "name": "Amazon Mechanical Turk",
-      "scope": "global",
-      "regions": [
-        "us-east-1"
-      ],
-      "regionCount": 1,
-      "endpointTypeCount": 1,
-      "endpointTypes": [
-        {
-          "type": "Service endpoints",
-          "sectionId": "amt_region",
-          "regions": [
-            "us-east-1"
-          ],
-          "regionCount": 1,
-          "excludedByNote": []
-        }
-      ],
-      "regionStatus": {
-        "us-east-1": "full"
       }
     },
     {
@@ -11453,12 +11444,14 @@
       "name": "Amazon Textract",
       "scope": "regional",
       "regions": [
+        "ap-northeast-1",
         "ap-northeast-2",
         "ap-south-1",
         "ap-southeast-1",
         "ap-southeast-2",
         "ca-central-1",
         "eu-central-1",
+        "eu-central-2",
         "eu-south-2",
         "eu-west-1",
         "eu-west-2",
@@ -11470,19 +11463,21 @@
         "us-west-1",
         "us-west-2"
       ],
-      "regionCount": 16,
+      "regionCount": 18,
       "endpointTypeCount": 1,
       "endpointTypes": [
         {
           "type": "Service endpoints",
           "sectionId": "textract_region",
           "regions": [
+            "ap-northeast-1",
             "ap-northeast-2",
             "ap-south-1",
             "ap-southeast-1",
             "ap-southeast-2",
             "ca-central-1",
             "eu-central-1",
+            "eu-central-2",
             "eu-south-2",
             "eu-west-1",
             "eu-west-2",
@@ -11494,17 +11489,19 @@
             "us-west-1",
             "us-west-2"
           ],
-          "regionCount": 16,
+          "regionCount": 18,
           "excludedByNote": []
         }
       ],
       "regionStatus": {
+        "ap-northeast-1": "full",
         "ap-northeast-2": "full",
         "ap-south-1": "full",
         "ap-southeast-1": "full",
         "ap-southeast-2": "full",
         "ca-central-1": "full",
         "eu-central-1": "full",
+        "eu-central-2": "full",
         "eu-south-2": "full",
         "eu-west-1": "full",
         "eu-west-2": "full",
@@ -15222,6 +15219,81 @@
       }
     },
     {
+      "slug": "codeconnections.html",
+      "name": "AWS CodeConnections",
+      "scope": "regional",
+      "regions": [
+        "ap-northeast-1",
+        "ap-northeast-2",
+        "ap-south-1",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ca-central-1",
+        "eu-central-1",
+        "eu-north-1",
+        "eu-south-1",
+        "eu-west-1",
+        "eu-west-2",
+        "eu-west-3",
+        "sa-east-1",
+        "us-east-1",
+        "us-east-2",
+        "us-gov-east-1",
+        "us-west-1",
+        "us-west-2"
+      ],
+      "regionCount": 18,
+      "endpointTypeCount": 1,
+      "endpointTypes": [
+        {
+          "type": "Service endpoints",
+          "sectionId": "codeconnections_endpoints",
+          "regions": [
+            "ap-northeast-1",
+            "ap-northeast-2",
+            "ap-south-1",
+            "ap-southeast-1",
+            "ap-southeast-2",
+            "ca-central-1",
+            "eu-central-1",
+            "eu-north-1",
+            "eu-south-1",
+            "eu-west-1",
+            "eu-west-2",
+            "eu-west-3",
+            "sa-east-1",
+            "us-east-1",
+            "us-east-2",
+            "us-gov-east-1",
+            "us-west-1",
+            "us-west-2"
+          ],
+          "regionCount": 18,
+          "excludedByNote": []
+        }
+      ],
+      "regionStatus": {
+        "ap-northeast-1": "full",
+        "ap-northeast-2": "full",
+        "ap-south-1": "full",
+        "ap-southeast-1": "full",
+        "ap-southeast-2": "full",
+        "ca-central-1": "full",
+        "eu-central-1": "full",
+        "eu-north-1": "full",
+        "eu-south-1": "full",
+        "eu-west-1": "full",
+        "eu-west-2": "full",
+        "eu-west-3": "full",
+        "sa-east-1": "full",
+        "us-east-1": "full",
+        "us-east-2": "full",
+        "us-gov-east-1": "full",
+        "us-west-1": "full",
+        "us-west-2": "full"
+      }
+    },
+    {
       "slug": "codedeploy.html",
       "name": "AWS CodeDeploy",
       "scope": "regional",
@@ -15532,10 +15604,11 @@
         "us-east-1",
         "us-east-2",
         "us-gov-east-1",
+        "us-gov-west-1",
         "us-west-1",
         "us-west-2"
       ],
-      "regionCount": 18,
+      "regionCount": 19,
       "endpointTypeCount": 1,
       "endpointTypes": [
         {
@@ -15558,10 +15631,11 @@
             "us-east-1",
             "us-east-2",
             "us-gov-east-1",
+            "us-gov-west-1",
             "us-west-1",
             "us-west-2"
           ],
-          "regionCount": 18,
+          "regionCount": 19,
           "excludedByNote": []
         }
       ],
@@ -15582,6 +15656,7 @@
         "us-east-1": "full",
         "us-east-2": "full",
         "us-gov-east-1": "full",
+        "us-gov-west-1": "full",
         "us-west-1": "full",
         "us-west-2": "full"
       }
@@ -19871,7 +19946,6 @@
         "eu-west-3",
         "il-central-1",
         "me-central-1",
-        "me-south-1",
         "mx-central-1",
         "sa-east-1",
         "us-east-1",
@@ -19881,7 +19955,7 @@
         "us-west-1",
         "us-west-2"
       ],
-      "regionCount": 36,
+      "regionCount": 35,
       "endpointTypeCount": 1,
       "endpointTypes": [
         {
@@ -19915,7 +19989,6 @@
             "eu-west-3",
             "il-central-1",
             "me-central-1",
-            "me-south-1",
             "mx-central-1",
             "sa-east-1",
             "us-east-1",
@@ -19925,7 +19998,7 @@
             "us-west-1",
             "us-west-2"
           ],
-          "regionCount": 36,
+          "regionCount": 35,
           "excludedByNote": []
         }
       ],
@@ -19957,7 +20030,6 @@
         "eu-west-3": "full",
         "il-central-1": "full",
         "me-central-1": "full",
-        "me-south-1": "full",
         "mx-central-1": "full",
         "sa-east-1": "full",
         "us-east-1": "full",
@@ -20940,26 +21012,44 @@
       "name": "AWS MCP Server",
       "scope": "regional",
       "regions": [
+        "ap-northeast-1",
+        "ap-southeast-1",
+        "ap-southeast-2",
         "eu-central-1",
-        "us-east-1"
+        "eu-west-1",
+        "eu-west-2",
+        "us-east-1",
+        "us-west-2"
       ],
-      "regionCount": 2,
+      "regionCount": 8,
       "endpointTypeCount": 1,
       "endpointTypes": [
         {
           "type": "Service endpoints",
           "sectionId": "aws-mcp_region",
           "regions": [
+            "ap-northeast-1",
+            "ap-southeast-1",
+            "ap-southeast-2",
             "eu-central-1",
-            "us-east-1"
+            "eu-west-1",
+            "eu-west-2",
+            "us-east-1",
+            "us-west-2"
           ],
-          "regionCount": 2,
+          "regionCount": 8,
           "excludedByNote": []
         }
       ],
       "regionStatus": {
+        "ap-northeast-1": "full",
+        "ap-southeast-1": "full",
+        "ap-southeast-2": "full",
         "eu-central-1": "full",
-        "us-east-1": "full"
+        "eu-west-1": "full",
+        "eu-west-2": "full",
+        "us-east-1": "full",
+        "us-west-2": "full"
       }
     },
     {
@@ -21208,25 +21298,64 @@
     {
       "slug": "network-security-manager.html",
       "name": "AWS Network Security Manager",
-      "scope": "global",
+      "scope": "regional",
       "regions": [
-        "us-east-1"
+        "ap-east-1",
+        "ap-northeast-1",
+        "ap-south-1",
+        "ap-southeast-1",
+        "ap-southeast-2",
+        "ap-southeast-5",
+        "ap-southeast-7",
+        "eu-central-1",
+        "eu-north-1",
+        "eu-south-2",
+        "eu-west-1",
+        "us-east-1",
+        "us-east-2",
+        "us-west-2"
       ],
-      "regionCount": 1,
+      "regionCount": 14,
       "endpointTypeCount": 1,
       "endpointTypes": [
         {
           "type": "Service endpoints",
           "sectionId": "network-security-manager_region",
           "regions": [
-            "us-east-1"
+            "ap-east-1",
+            "ap-northeast-1",
+            "ap-south-1",
+            "ap-southeast-1",
+            "ap-southeast-2",
+            "ap-southeast-5",
+            "ap-southeast-7",
+            "eu-central-1",
+            "eu-north-1",
+            "eu-south-2",
+            "eu-west-1",
+            "us-east-1",
+            "us-east-2",
+            "us-west-2"
           ],
-          "regionCount": 1,
+          "regionCount": 14,
           "excludedByNote": []
         }
       ],
       "regionStatus": {
-        "us-east-1": "full"
+        "ap-east-1": "full",
+        "ap-northeast-1": "full",
+        "ap-south-1": "full",
+        "ap-southeast-1": "full",
+        "ap-southeast-2": "full",
+        "ap-southeast-5": "full",
+        "ap-southeast-7": "full",
+        "eu-central-1": "full",
+        "eu-north-1": "full",
+        "eu-south-2": "full",
+        "eu-west-1": "full",
+        "us-east-1": "full",
+        "us-east-2": "full",
+        "us-west-2": "full"
       }
     },
     {
@@ -21497,16 +21626,6 @@
       }
     },
     {
-      "slug": "panorama.html",
-      "name": "AWS Panorama",
-      "scope": "unknown",
-      "regions": [],
-      "regionCount": 0,
-      "endpointTypeCount": 0,
-      "endpointTypes": [],
-      "regionStatus": {}
-    },
-    {
       "slug": "pcs.html",
       "name": "AWS Parallel Computing Service",
       "scope": "regional",
@@ -21516,11 +21635,14 @@
         "ap-northeast-2",
         "ap-northeast-3",
         "ap-south-1",
+        "ap-south-2",
         "ap-southeast-1",
         "ap-southeast-2",
         "ap-southeast-3",
         "ap-southeast-4",
+        "ap-southeast-5",
         "ap-southeast-6",
+        "ca-central-1",
         "eu-central-1",
         "eu-north-1",
         "eu-south-1",
@@ -21535,7 +21657,7 @@
         "us-gov-west-1",
         "us-west-2"
       ],
-      "regionCount": 23,
+      "regionCount": 26,
       "endpointTypeCount": 1,
       "endpointTypes": [
         {
@@ -21547,11 +21669,14 @@
             "ap-northeast-2",
             "ap-northeast-3",
             "ap-south-1",
+            "ap-south-2",
             "ap-southeast-1",
             "ap-southeast-2",
             "ap-southeast-3",
             "ap-southeast-4",
+            "ap-southeast-5",
             "ap-southeast-6",
+            "ca-central-1",
             "eu-central-1",
             "eu-north-1",
             "eu-south-1",
@@ -21566,7 +21691,7 @@
             "us-gov-west-1",
             "us-west-2"
           ],
-          "regionCount": 23,
+          "regionCount": 26,
           "excludedByNote": []
         }
       ],
@@ -21576,11 +21701,14 @@
         "ap-northeast-2": "full",
         "ap-northeast-3": "full",
         "ap-south-1": "full",
+        "ap-south-2": "full",
         "ap-southeast-1": "full",
         "ap-southeast-2": "full",
         "ap-southeast-3": "full",
         "ap-southeast-4": "full",
+        "ap-southeast-5": "full",
         "ap-southeast-6": "full",
+        "ca-central-1": "full",
         "eu-central-1": "full",
         "eu-north-1": "full",
         "eu-south-1": "full",
@@ -25233,7 +25361,7 @@
     },
     {
       "slug": "wellarchitected.html",
-      "name": "AWS Well-Architected Tool",
+      "name": "AWS Well-Architected",
       "scope": "regional",
       "regions": [
         "ap-east-1",
@@ -25258,10 +25386,10 @@
         "us-west-2"
       ],
       "regionCount": 20,
-      "endpointTypeCount": 1,
+      "endpointTypeCount": 2,
       "endpointTypes": [
         {
-          "type": "Service endpoints",
+          "type": "AWS Well-Architected Tool endpoints",
           "sectionId": "wellarchitected_region",
           "regions": [
             "ap-east-1",
@@ -25287,28 +25415,39 @@
           ],
           "regionCount": 20,
           "excludedByNote": []
+        },
+        {
+          "type": "AWS Well-Architected Agent endpoints",
+          "sectionId": "wellarchitected-agent_region",
+          "regions": [
+            "us-east-1",
+            "us-east-2",
+            "us-west-2"
+          ],
+          "regionCount": 3,
+          "excludedByNote": []
         }
       ],
       "regionStatus": {
-        "ap-east-1": "full",
-        "ap-northeast-1": "full",
-        "ap-northeast-2": "full",
-        "ap-south-1": "full",
-        "ap-southeast-1": "full",
-        "ap-southeast-2": "full",
-        "ca-central-1": "full",
-        "eu-central-1": "full",
-        "eu-north-1": "full",
-        "eu-west-1": "full",
-        "eu-west-2": "full",
-        "eu-west-3": "full",
-        "me-south-1": "full",
-        "sa-east-1": "full",
+        "ap-east-1": "partial",
+        "ap-northeast-1": "partial",
+        "ap-northeast-2": "partial",
+        "ap-south-1": "partial",
+        "ap-southeast-1": "partial",
+        "ap-southeast-2": "partial",
+        "ca-central-1": "partial",
+        "eu-central-1": "partial",
+        "eu-north-1": "partial",
+        "eu-west-1": "partial",
+        "eu-west-2": "partial",
+        "eu-west-3": "partial",
+        "me-south-1": "partial",
+        "sa-east-1": "partial",
         "us-east-1": "full",
         "us-east-2": "full",
-        "us-gov-east-1": "full",
-        "us-gov-west-1": "full",
-        "us-west-1": "full",
+        "us-gov-east-1": "partial",
+        "us-gov-west-1": "partial",
+        "us-west-1": "partial",
         "us-west-2": "full"
       }
     },
@@ -25754,81 +25893,6 @@
         "us-east-2": "full",
         "us-gov-east-1": "full",
         "us-gov-west-1": "full",
-        "us-west-1": "full",
-        "us-west-2": "full"
-      }
-    },
-    {
-      "slug": "codeconnections.html",
-      "name": "CodeConnections",
-      "scope": "regional",
-      "regions": [
-        "ap-northeast-1",
-        "ap-northeast-2",
-        "ap-south-1",
-        "ap-southeast-1",
-        "ap-southeast-2",
-        "ca-central-1",
-        "eu-central-1",
-        "eu-north-1",
-        "eu-south-1",
-        "eu-west-1",
-        "eu-west-2",
-        "eu-west-3",
-        "sa-east-1",
-        "us-east-1",
-        "us-east-2",
-        "us-gov-east-1",
-        "us-west-1",
-        "us-west-2"
-      ],
-      "regionCount": 18,
-      "endpointTypeCount": 1,
-      "endpointTypes": [
-        {
-          "type": "Service endpoints",
-          "sectionId": "codeconnections_endpoints",
-          "regions": [
-            "ap-northeast-1",
-            "ap-northeast-2",
-            "ap-south-1",
-            "ap-southeast-1",
-            "ap-southeast-2",
-            "ca-central-1",
-            "eu-central-1",
-            "eu-north-1",
-            "eu-south-1",
-            "eu-west-1",
-            "eu-west-2",
-            "eu-west-3",
-            "sa-east-1",
-            "us-east-1",
-            "us-east-2",
-            "us-gov-east-1",
-            "us-west-1",
-            "us-west-2"
-          ],
-          "regionCount": 18,
-          "excludedByNote": []
-        }
-      ],
-      "regionStatus": {
-        "ap-northeast-1": "full",
-        "ap-northeast-2": "full",
-        "ap-south-1": "full",
-        "ap-southeast-1": "full",
-        "ap-southeast-2": "full",
-        "ca-central-1": "full",
-        "eu-central-1": "full",
-        "eu-north-1": "full",
-        "eu-south-1": "full",
-        "eu-west-1": "full",
-        "eu-west-2": "full",
-        "eu-west-3": "full",
-        "sa-east-1": "full",
-        "us-east-1": "full",
-        "us-east-2": "full",
-        "us-gov-east-1": "full",
         "us-west-1": "full",
         "us-west-2": "full"
       }
@@ -26692,7 +26756,6 @@
         "eu-west-3",
         "il-central-1",
         "me-central-1",
-        "me-south-1",
         "mx-central-1",
         "sa-east-1",
         "us-east-1",
@@ -26700,7 +26763,7 @@
         "us-west-1",
         "us-west-2"
       ],
-      "regionCount": 32,
+      "regionCount": 31,
       "endpointTypeCount": 1,
       "endpointTypes": [
         {
@@ -26732,7 +26795,6 @@
             "eu-west-3",
             "il-central-1",
             "me-central-1",
-            "me-south-1",
             "mx-central-1",
             "sa-east-1",
             "us-east-1",
@@ -26740,7 +26802,7 @@
             "us-west-1",
             "us-west-2"
           ],
-          "regionCount": 32,
+          "regionCount": 31,
           "excludedByNote": []
         }
       ],
@@ -26770,7 +26832,6 @@
         "eu-west-3": "full",
         "il-central-1": "full",
         "me-central-1": "full",
-        "me-south-1": "full",
         "mx-central-1": "full",
         "sa-east-1": "full",
         "us-east-1": "full",
@@ -26951,6 +27012,7 @@
         "ap-southeast-2",
         "ap-southeast-3",
         "ap-southeast-4",
+        "ap-southeast-6",
         "ca-central-1",
         "eu-central-1",
         "eu-central-2",
@@ -26970,7 +27032,7 @@
         "us-west-1",
         "us-west-2"
       ],
-      "regionCount": 29,
+      "regionCount": 30,
       "endpointTypeCount": 1,
       "endpointTypes": [
         {
@@ -26988,6 +27050,7 @@
             "ap-southeast-2",
             "ap-southeast-3",
             "ap-southeast-4",
+            "ap-southeast-6",
             "ca-central-1",
             "eu-central-1",
             "eu-central-2",
@@ -27007,7 +27070,7 @@
             "us-west-1",
             "us-west-2"
           ],
-          "regionCount": 29,
+          "regionCount": 30,
           "excludedByNote": []
         }
       ],
@@ -27023,6 +27086,7 @@
         "ap-southeast-2": "full",
         "ap-southeast-3": "full",
         "ap-southeast-4": "full",
+        "ap-southeast-6": "full",
         "ca-central-1": "full",
         "eu-central-1": "full",
         "eu-central-2": "full",
